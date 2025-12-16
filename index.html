@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CADASTRO</title>
+    <link rel="stylesheet" href="estilos/mobile.css">
+    <link rel="stylesheet" href="estilos/paisagem.css">
+    
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+
+</head>
+<body>
+    <main>
+        <section id="login">
+            <div id="img"></div>
+            <div id="form">
+                <h1>LOGIN</h1>
+                <p>Seja bem-vindo(a) novamente. Faça login para acessar sua conta.</p>
+                <form action="cadastro.php" method="post">
+                
+                    <div class="campo">
+                    <i class="material-icons">person</i>
+                        <label for="iemail"></label>
+                        <input type="email" name="email" id="iemail" autocomplete="on" placeholder="email@email.com" required maxlength="30" minlength="8" size="20">
+                    </div>
+                    <div class="campo">
+                         <i class="material-icons">key</i>
+                        <label for="senha"></label>
+                        <input type="password" name="senha" id="isenha" autocomplete="current-password" placeholder="senha de acesso" required maxlength="30" minlength="8" size="20" >
+                    </div>
+                    <div class="campo">
+                        <input type="submit" value="Entrar">
+                    </div>
+                </form>
+            </div>
+
+        </section>
+
+
+    </main>
+
+</body>
+</html>

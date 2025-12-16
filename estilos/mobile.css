@@ -1,0 +1,112 @@
+@charset "utf-8";
+/*mobile first*/
+
+*{
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    font-size: 16px;
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+
+
+
+html, body{
+    width: 100vw;
+    height:100vh ;
+    
+    
+}
+body{
+    background: url(../img/route66.jpg) no-repeat;
+    background-position: center center;
+    background-size: cover;
+    
+   }
+
+
+main{
+    position: relative;
+    height: 100vh;
+    width: 100vw;
+}
+#img{
+    display: block;
+    width: 100%;
+    height: 200px; /* altura da imagem */
+    background: url(../img/opalass.jpg) no-repeat;
+    background-position: right bottom;
+    background-size: cover;
+}
+
+
+
+#login{
+    background: white;
+    width: 250px;
+    height: 450px;
+    position: relative;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    overflow: hidden;
+    border-radius: 10px;
+    box-shadow: 0px 0px 10px rgb(0, 0, 0);
+    transition: width .3s, height .3s;
+    transition-timing-function: ease ;
+    
+}
+ #form{
+    display: block;
+    background: rgb(255, 255, 255);
+    text-align: center;
+    padding: 10px;
+    
+    
+}
+form > div.campo{
+    background-color: blueviolet;
+    height: 40px;
+    border-radius: 8px;
+    margin: 10px 0px;
+    
+}
+div.campo > i{
+    color: rgb(0, 0, 0);
+    font-size: 1.5em;
+    width: 40px;
+    padding: 7px;
+}
+div.campo > input{
+    font-size: 1em;
+    width: 80%;
+    height: 70%;
+    padding-top: 5px;
+    border: 0px;
+    border-radius: 8px;
+}
+
+
+
+/* O botão "Entrar" (input type="submit") */
+.campo > input[type="submit"] {
+    display: block; /* Garante que o botão ocupe toda a linha */
+    width: 100%; /* Ocupa a largura total */
+    height: 40px;
+    background-color: rgb(0, 0, 0); /* Cor para o botão */
+    color: rgb(255, 255, 255);
+    font-size: 1em;
+    border: none;
+    border-radius: 5px;
+    
+     /* Adiciona espaço acima do botão */
+    cursor: pointer;
+}
+.campo > input[type="submit"]:hover{
+    background: rgba(64, 66, 64, 0.411);
+    border-radius: 5px;
+}
+
+
+
+

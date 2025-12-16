@@ -1,0 +1,26 @@
+@charset "utf-8";
+@media screen and (min-width: 1024px) {
+
+    #principal {
+        width: 420px;
+        margin: 60px auto;
+        padding: 20px;
+    }
+
+    #principal img {
+        width: calc(100% + 40px);
+        margin: -20px -20px 15px -20px;
+    }
+
+    h1 {
+        font-size: 1.6em;
+    }
+
+    p {
+        font-size: 1.05em;
+    }
+
+    input {
+        padding: 8px;
+    }
+}
